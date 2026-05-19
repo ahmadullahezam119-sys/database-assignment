@@ -1,0 +1,11 @@
+DECLARE
+    v_units  NUMBER := &enter_total_units_consumed;
+    v_bill   NUMBER;
+BEGIN
+    IF v_units <= 100 THEN
+        v_bill := v_units * 5;
+    ELSE
+        v_bill := (100 * 5) + ((v_units - 100) * 10);
+    END IF;
+    DBMS_OUTPUT.PUT_LINE('Total Electricity Bill: ' || v_bill);
+END;

@@ -1,0 +1,15 @@
+DECLARE
+    v_num1 NUMBER := &enter_first_number;
+    v_num2 NUMBER := &enter_second_number;
+    v_num3 NUMBER := &enter_third_number;
+    v_max  NUMBER;
+BEGIN
+    IF v_num1 >= v_num2 AND v_num1 >= v_num3 THEN
+        v_max := v_num1;
+    ELSIF v_num2 >= v_num1 AND v_num2 >= v_num3 THEN
+        v_max := v_num2;
+    ELSE
+        v_max := v_num3;
+    END IF;
+    DBMS_OUTPUT.PUT_LINE('The largest number is: ' || v_max);
+END;

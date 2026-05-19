@@ -1,0 +1,13 @@
+DECLARE
+    v_num       NUMBER := &enter_a_number;
+    v_factorial NUMBER := 1;
+BEGIN
+    IF v_num < 0 THEN
+        DBMS_OUTPUT.PUT_LINE('Factorial is not defined for negative numbers.');
+    ELSE
+        FOR i IN 1..v_num LOOP
+            v_factorial := v_factorial * i;
+        END LOOP;
+        DBMS_OUTPUT.PUT_LINE('The factorial of ' || v_num || ' is: ' || v_factorial);
+    END IF;
+END;

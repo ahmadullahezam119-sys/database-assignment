@@ -1,0 +1,10 @@
+DECLARE
+    v_num1 NUMBER := &enter_first_number;
+    v_num2 NUMBER := &enter_second_number;
+    v_num3 NUMBER := &enter_third_number;
+    v_avg  NUMBER;
+BEGIN
+    v_avg := (v_num1 + v_num2 + v_num3) / 3;
+    DBMS_OUTPUT.PUT_LINE('The average is: ' || ROUND(v_avg, 2));
+END;
+/

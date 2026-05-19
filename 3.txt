@@ -1,0 +1,7 @@
+DECLARE
+    v_side NUMBER := &enter_side_of_square;
+    v_area NUMBER;
+BEGIN
+    v_area := v_side * v_side;
+    DBMS_OUTPUT.PUT_LINE('The area of the square is: ' || v_area);
+END;

@@ -1,0 +1,16 @@
+DECLARE
+    v_score NUMBER := &enter_student_score_out_of_100;
+    v_grade VARCHAR2(2);
+BEGIN
+    IF v_score >= 90 AND v_score <= 100 THEN v_grade := 'A';
+    ELSIF v_score >= 80 AND v_score < 90 THEN v_grade := 'B';
+    ELSIF v_score >= 70 AND v_score < 80 THEN v_grade := 'C';
+    ELSIF v_score >= 60 AND v_score < 70 THEN v_grade := 'D';
+    ELSIF v_score >= 0 AND v_score < 60  THEN v_grade := 'F';
+    ELSE 
+        DBMS_OUTPUT.PUT_LINE('Invalid score entered.');
+        RETURN;
+    END IF;
+    
+    DBMS_OUTPUT.PUT_LINE('The student grade is: ' || v_grade);
+END;

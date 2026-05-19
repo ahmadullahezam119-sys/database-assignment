@@ -1,0 +1,8 @@
+DECLARE
+    v_length NUMBER := &enter_length;
+    v_width  NUMBER := &enter_width;
+    v_area   NUMBER;
+BEGIN
+    v_area := v_length * v_width;
+    DBMS_OUTPUT.PUT_LINE('The area of the rectangle is: ' || v_area);
+END;

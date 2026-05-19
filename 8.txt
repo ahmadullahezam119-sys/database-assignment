@@ -1,0 +1,7 @@
+DECLARE
+    v_celsius    NUMBER := &enter_celsius;
+    v_fahrenheit NUMBER;
+BEGIN
+    v_fahrenheit := (v_celsius * 9/5) + 32;
+    DBMS_OUTPUT.PUT_LINE(v_celsius || '°C is equal to ' || v_fahrenheit || '°F');
+END;

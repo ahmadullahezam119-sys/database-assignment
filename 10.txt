@@ -1,0 +1,10 @@
+DECLARE
+    v_sum NUMBER := 0;
+    i     NUMBER := 1;
+BEGIN
+    WHILE i <= 100 LOOP
+        v_sum := v_sum + i;
+        i := i + 1;
+    END LOOP;
+    DBMS_OUTPUT.PUT_LINE('The sum of numbers from 1 to 100 is: ' || v_sum);
+END;
